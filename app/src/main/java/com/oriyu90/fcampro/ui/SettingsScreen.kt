@@ -41,8 +41,8 @@ import com.oriyu90.fcampro.R
 import com.oriyu90.fcampro.core.AppSettings
 import com.oriyu90.fcampro.core.LocaleController
 
-private const val URL_DEVELOPER = "https://studio-rizi.pages.dev/"
-private const val URL_PROJECT = "https://studio-rizi.pages.dev/projects/fcam-pro/"
+private const val URL_DEVELOPER = "https://yukiorita.pages.dev/"
+private const val URL_PROJECT = "https://yukiorita.pages.dev/projects/fcam-pro/"
 private const val URL_SOURCE = "https://github.com/oriyu90/fcam-pro"
 
 @OptIn(ExperimentalMaterial3Api::class)
